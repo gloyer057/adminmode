@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "adminmode",
+  "version": "${version}",
+  "name": "AdminMode",
+  "description": "Мод для управления режимом администратора с интеграцией LuckPerms.",
+  "authors": [
+    "gloyer057"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "server": [
+      "com.gloyer057.adminmode.AdminModeMod"
+    ],
+    "client": [
+      "com.gloyer057.adminmode.AdminModeClientMod"
+    ]
+  },
+  "mixins": [
+    "adminmode.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "luckperms": "*"
+  }
+}
